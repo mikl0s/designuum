@@ -1,0 +1,23 @@
+:root {
+  --color-bg: #ffffff;
+  --color-fg: #111111;
+  --color-accent: #533afd;
+  --radius: 6px;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --color-bg: #0b0b0b; --color-fg: #f4f4f4; }
+}
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: system-ui, sans-serif;
+  font-size: 16px;
+}
+.hero { font-size: 48px; font-weight: 300; letter-spacing: -0.96px; }
+.cta {
+  background: var(--color-accent); color: #fff;
+  padding: 8px 16px; border: 0; border-radius: var(--radius);
+  box-shadow: rgba(50,50,93,0.25) 0px 6px 12px -6px;
+}
+.card { border: 1px solid #e5edf5; border-radius: var(--radius); padding: 16px; }

@@ -1,0 +1,21 @@
+{
+  "name": "design",
+  "version": "1.0.0",
+  "description": "Generate stitch-format DESIGN.md from any URL",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "culori": "4.0.1",
+    "linkedom": "0.18.5",
+    "playwright": "^1.59.1"
+  },
+  "devDependencies": {
+    "vitest": "^4.1.4"
+  }
+}
